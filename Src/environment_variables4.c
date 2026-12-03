@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   environment_variables4.c                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: xupan <xupan@student.42.fr>                +#+  +:+       +#+        */
+/*   By: mlaurent <mlaurent@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/02 17:16:14 by xupan             #+#    #+#             */
-/*   Updated: 2025/05/16 17:13:44 by xupan            ###   ########.fr       */
+/*   Updated: 2026/12/03 13:24:58 by mlaurent         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,9 +40,9 @@ char	*expand_variable(t_env *env, char *cmd)
 {
 	t_expander	expander;
 	char		*result;
-	int			had_env_var;
+	// int			had_env_var;
 
-	had_env_var = has_env_var(cmd);
+	// had_env_var = has_env_var(cmd);
 	init_expander(env, &expander);
 	if (calculate_expansion(env, cmd, &expander))
 	{
