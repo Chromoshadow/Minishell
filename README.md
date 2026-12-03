@@ -42,10 +42,10 @@ exit	    Exit the shell.
 
 The shell supports the following redirections:
 
-<	Redirect standard input.
->	Redirect standard output (overwrite).
->>	Redirect standard output (append).
-<<	Here-document (read input until a delimiter is encountered).
+Redirect standard input :                                     <	
+Redirect standard output (overwrite) :                        >	
+Redirect standard output (append) :                           >>	 
+Here-document (read input until a delimiter is encountered) : <<	
 
 ### Pipes
 
